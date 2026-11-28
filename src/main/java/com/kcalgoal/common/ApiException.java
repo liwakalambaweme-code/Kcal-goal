@@ -32,6 +32,10 @@ public class ApiException extends RuntimeException {
         return new ApiException(HttpStatus.BAD_REQUEST, code, message, null, null, null);
     }
 
+    public static ApiException unauthorized(String code, String message) {
+        return new ApiException(HttpStatus.UNAUTHORIZED, code, message, null, null, null);
+    }
+
     public static ApiException wrongCode(String message, int attemptsRemaining) {
         return new ApiException(HttpStatus.BAD_REQUEST, "INVALID_CODE", message, null, null, attemptsRemaining);
     }

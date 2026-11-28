@@ -1,16 +1,7 @@
 package com.kcalgoal.user;
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.PrePersist;
-import jakarta.persistence.PreUpdate;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
+import java.time.*;
 
-import java.time.Instant;
 import java.util.UUID;
 
 @Entity 
@@ -43,6 +34,14 @@ public class User {
     private Instant termsAcceptedAt;
 
     private Instant deletionRequestedAt;
+
+        @Column(nullable = false)
+    private int failedLoginAttempts = 0;
+
+    @Column(nullable = false)
+    private int lockoutCount = 0;
+
+    private Instant lockedUntil;
 
     @Column(nullable = false, updatable= false)
     private Instant createdAt;
@@ -113,6 +112,46 @@ public class User {
     public boolean isEmailVerified(){
     return emailVerifiedAt != null;
 }
+
+        public int getFailedLoginAttempts() {
+        return failedLoginAttempts;
+    }
+
+    public int getLockoutCount() {
+        return lockoutCount;
+    }
+
+    public Instant getLockedUntil() {
+        return lockedUntil;
+    }
+
+    public boolean isLocked(Instant now) {
+        return lockedUntil != null && lockedUntil.isAfter(now);
+    }
+
+    public void clearLoginFailures() {
+        failedLoginAttempts = 0;
+        lockoutCount = 0;
+        lockedUntil = null;
+    }
+
+    /** Counts a wrong password. Returns true when this failure starts a lockout. */
+    public boolean registerFailedLogin(Instant now, int maxAttempts, Duration base, Duration cap) {
+        failedLoginAttempts++;
+        if (failedLoginAttempts < maxAttempts) {
+            return false;
+        }
+        lockoutCount++;
+        failedLoginAttempts = 0;
+        // 1st lockout = base, 2nd = 2 x base, 3rd = 4 x base ... never longer than cap
+        Duration length = base.multipliedBy(1L << Math.min(lockoutCount - 1, 20));
+        if (length.compareTo(cap) > 0) {
+            length = cap;
+        }
+        lockedUntil = now.plus(length);
+        return true;
+    }
+
     //setters
     public void setUsername(String username){
         this.username = username;

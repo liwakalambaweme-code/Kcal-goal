@@ -7,7 +7,7 @@ import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Component;
 
 /**
- * DEVELOPMENT STUB: prints the code to the console instead of emailing it.
+ * DEVELOPMENT STUB: prints emails to the console instead of sending them.
  * Replace with a real provider before production (tests use their own capturing sender).
  * Never log codes in production.
  */
@@ -21,5 +21,11 @@ public class LoggingEmailSender implements EmailSender {
     public void sendVerificationCode(String toEmail, String username, String code, Duration validFor) {
         log.info("[DEV EMAIL STUB] To: {} | Hi {}, your verification code is {} (valid {} minutes)",
                 toEmail, username, code, validFor.toMinutes());
+    }
+
+    @Override
+    public void sendLockoutNotice(String toEmail, String username, Duration lockedFor) {
+        log.info("[DEV EMAIL STUB] To: {} | Hi {}, too many wrong passwords. Login is paused for {} minutes.",
+                toEmail, username, lockedFor.toMinutes());
     }
 }
