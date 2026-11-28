@@ -88,6 +88,13 @@ protected EmailVerification(){
     public Instant getInvalidatedAt() {
         return invalidatedAt;
     }
+    public boolean isUsable() {
+    return consumedAt == null && invalidatedAt == null;
+}
+
+public boolean isExpired(Instant now) {
+    return !expiresAt.isAfter(now);
+}
 public void consume() {
     this.consumedAt = Instant.now();
 }

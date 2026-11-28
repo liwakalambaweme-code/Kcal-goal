@@ -1,0 +1,21 @@
+# Reserved or blocked usernames, one word per line. Lines starting with # are ignored.
+# Matching is by whole word, ignoring case and look-alike digits (adm1n = admin).
+#
+# This file only holds RESERVED words (names that could be mistaken for the company).
+# Add offensive terms yourself, or point kcalgoal.blocked-usernames-file at a private
+# file so they never sit in the public repository.
+admin
+administrator
+root
+support
+system
+moderator
+staff
+official
+kcalgoal
+help
+helpdesk
+security
+null
+undefined
+anonymous

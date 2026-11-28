@@ -110,7 +110,9 @@ public class User {
     public Instant getUpdatedAt(){
         return updatedAt;
     }
-
+    public boolean isEmailVerified(){
+    return emailVerifiedAt != null;
+}
     //setters
     public void setUsername(String username){
         this.username = username;
@@ -142,12 +144,6 @@ public class User {
          this.deletionRequestedAt = deletionRequestedAt;
      }
 
-     public void setCreatedAt(Instant createdAt) {
-         this.createdAt = createdAt;
-     }
-
-     public void setUpdatedAt(Instant updatedAt) {
-         this.updatedAt = updatedAt;
-     }   
+       
        
 }
