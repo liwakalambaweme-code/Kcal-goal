@@ -28,4 +28,22 @@ public class LoggingEmailSender implements EmailSender {
         log.info("[DEV EMAIL STUB] To: {} | Hi {}, too many wrong passwords. Login is paused for {} minutes.",
                 toEmail, username, lockedFor.toMinutes());
     }
+
+    @Override
+    public void sendLoginCode(String toEmail, String username, String code, Duration validFor) {
+        log.info("[DEV EMAIL STUB] To: {} | Hi {}, your login code is {} (valid {} minutes)",
+                toEmail, username, code, validFor.toMinutes());
+    }
+
+    @Override
+    public void sendPasswordResetCode(String toEmail, String username, String code, Duration validFor) {
+        log.info("[DEV EMAIL STUB] To: {} | Hi {}, your password reset code is {} (valid {} minutes)",
+                toEmail, username, code, validFor.toMinutes());
+    }
+
+    @Override
+    public void sendPasswordChangedNotice(String toEmail, String username) {
+        log.info("[DEV EMAIL STUB] To: {} | Hi {}, your password was just changed. If this was not you, reset it now.",
+                toEmail, username);
+    }
 }

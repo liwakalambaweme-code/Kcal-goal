@@ -71,6 +71,13 @@ public class SessionService {
         sessions.revokeAllForUser(userId, Instant.now());
     }
 
+        /** Ends every session of this user except the one this token belongs to. */
+    @Transactional
+    public void revokeOthers(String rawToken) {
+        sessions.findByTokenHash(hash(rawToken)).ifPresent(
+                s -> sessions.revokeOthers(s.getUser().getId(), s.getId(), Instant.now()));
+    }
+    
     private static String hash(String token) {
         try {
             MessageDigest md = MessageDigest.getInstance("SHA-256");

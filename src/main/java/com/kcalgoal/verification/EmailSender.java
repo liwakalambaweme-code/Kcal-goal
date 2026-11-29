@@ -7,4 +7,10 @@ public interface EmailSender {
     void sendVerificationCode(String toEmail, String username, String code, Duration validFor);
 
     void sendLockoutNotice(String toEmail, String username, Duration lockedFor);
+
+    void sendLoginCode(String toEmail, String username, String code, Duration validFor);
+
+    void sendPasswordResetCode(String toEmail, String username, String code, Duration validFor);
+
+    void sendPasswordChangedNotice(String toEmail, String username);
 }

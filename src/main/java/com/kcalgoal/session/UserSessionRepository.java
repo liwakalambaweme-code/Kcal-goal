@@ -15,4 +15,8 @@ public interface UserSessionRepository extends JpaRepository<UserSession, UUID> 
     @Modifying(flushAutomatically = true)
     @Query("update UserSession s set s.revokedAt = :now where s.user.id = :userId and s.revokedAt is null")
     int revokeAllForUser(@Param("userId") UUID userId, @Param("now") Instant now);
+        @Modifying(flushAutomatically = true)
+    @Query("update UserSession s set s.revokedAt = :now "
+            + "where s.user.id = :userId and s.id <> :keepId and s.revokedAt is null")
+    int revokeOthers(@Param("userId") UUID userId, @Param("keepId") UUID keepId, @Param("now") Instant now);
 }
