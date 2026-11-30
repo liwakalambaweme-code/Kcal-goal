@@ -44,6 +44,37 @@ public class ApiException extends RuntimeException {
         return new ApiException(HttpStatus.TOO_MANY_REQUESTS, code, message, null, retryAfterSeconds, null);
     }
 
+    // ---- added in slice 4 ----
+
+    public static ApiException forbidden(String code, String message) {
+        return new ApiException(HttpStatus.FORBIDDEN, code, message, null, null, null);
+    }
+
+    public static ApiException notFound(String code, String message) {
+        return new ApiException(HttpStatus.NOT_FOUND, code, message, null, null, null);
+    }
+
+    public static ApiException conflict(String code, String message) {
+        return new ApiException(HttpStatus.CONFLICT, code, message, null, null, null);
+    }
+
+    public static ApiException serviceUnavailable(String code, String message) {
+        return new ApiException(HttpStatus.SERVICE_UNAVAILABLE, code, message, null, null, null);
+    }
+
+    /** A 400 that points at one input box (red outline plus short message in the app). */
+    public static ApiException invalidField(String field, String message) {
+        return fieldError(HttpStatus.BAD_REQUEST, "VALIDATION_FAILED", field, message);
+    }
+
+    /**
+     * "Are you sure?" answer: the value is unusual but allowed. The app shows the message and, if the
+     * person insists, sends the same request again with confirmUnusual = true.
+     */
+    public static ApiException confirmationRequired(String field, String message) {
+        return fieldError(HttpStatus.CONFLICT, "CONFIRMATION_REQUIRED", field, message);
+    }
+
     public HttpStatus getStatus() { return status; }
     public String getCode() { return code; }
     public List<ApiError.FieldIssue> getFieldErrors() { return fieldErrors; }

@@ -8,9 +8,15 @@ import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
+import org.springframework.web.HttpMediaTypeNotSupportedException;
+import org.springframework.web.HttpRequestMethodNotSupportedException;
 import org.springframework.web.bind.MethodArgumentNotValidException;
+import org.springframework.web.bind.MissingRequestHeaderException;
+import org.springframework.web.bind.MissingServletRequestParameterException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
+import org.springframework.web.servlet.resource.NoResourceFoundException;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {
@@ -45,12 +51,37 @@ public class GlobalExceptionHandler {
                 new ApiError(400, "MALFORMED_REQUEST", "The request could not be read.", null, null, null));
     }
 
-    /** Safety net: two people grabbing the same username at the same instant hit the unique index. */
+    @ExceptionHandler({MethodArgumentTypeMismatchException.class,
+            MissingServletRequestParameterException.class, MissingRequestHeaderException.class})
+    ResponseEntity<ApiError> handleBadParameter(Exception e) {
+        return ResponseEntity.badRequest().body(
+                new ApiError(400, "INVALID_PARAMETER", "A request parameter is missing or not valid.", null, null, null));
+    }
+
+    @ExceptionHandler(NoResourceFoundException.class)
+    ResponseEntity<ApiError> handleNoResource(NoResourceFoundException e) {
+        return ResponseEntity.status(HttpStatus.NOT_FOUND).body(
+                new ApiError(404, "NOT_FOUND", "That address does not exist.", null, null, null));
+    }
+
+    @ExceptionHandler(HttpRequestMethodNotSupportedException.class)
+    ResponseEntity<ApiError> handleMethod(HttpRequestMethodNotSupportedException e) {
+        return ResponseEntity.status(HttpStatus.METHOD_NOT_ALLOWED).body(
+                new ApiError(405, "METHOD_NOT_ALLOWED", "That action is not allowed here.", null, null, null));
+    }
+
+    @ExceptionHandler(HttpMediaTypeNotSupportedException.class)
+    ResponseEntity<ApiError> handleMediaType(HttpMediaTypeNotSupportedException e) {
+        return ResponseEntity.status(HttpStatus.UNSUPPORTED_MEDIA_TYPE).body(
+                new ApiError(415, "UNSUPPORTED_MEDIA_TYPE", "Send JSON please.", null, null, null));
+    }
+
+    /** Safety net: two people grabbing the same unique value at the same instant hit a unique index. */
     @ExceptionHandler(DataIntegrityViolationException.class)
     ResponseEntity<ApiError> handleIntegrity(DataIntegrityViolationException e) {
         log.warn("Data integrity violation", e);
         return ResponseEntity.status(HttpStatus.CONFLICT).body(
-                new ApiError(409, "CONFLICT", "That username or email was just taken. Please try again.",
+                new ApiError(409, "CONFLICT", "That was just taken or changed. Please try again.",
                         null, null, null));
     }
 
