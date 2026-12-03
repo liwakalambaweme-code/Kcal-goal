@@ -1,0 +1,2002 @@
+﻿[INFO] Scanning for projects...
+[INFO] Loaded 24726 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------------< com.kcalgoal:kcal-goal >-----------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24726 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-community-db-support (https://maven.pkg.github.com/flyway/flyway-community-db-support): HTTP Status: 401
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to MavenFeed (https://red-gate.pkgs.visualstudio.com/MavenFeed/_packaging/MavenFeed/maven/v1/): HTTP Status: 401
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ kcal-goal ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ kcal-goal ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ kcal-goal ---
+[INFO] skip non existing resourceDirectory C:\Users\hp\Desktop\Kcal-goal\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ kcal-goal ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ kcal-goal ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.kcalgoal.profile.ProfileGoalsWeightFlowTest
+07:57:34.776 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.kcalgoal.profile.ProfileGoalsWeightFlowTest]: ProfileGoalsWeightFlowTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+07:57:34.797 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.kcalgoal.testsupport.ApiTestBase]: ApiTestBase does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+07:57:35.120 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.kcalgoal.KcalGoalApplication for test class com.kcalgoal.profile.ProfileGoalsWeightFlowTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-03T07:57:36.371+02:00  INFO 19936 --- [kcal-goal] [           main] c.k.profile.ProfileGoalsWeightFlowTest   : Starting ProfileGoalsWeightFlowTest using Java 26.0.1 with PID 19936 (started by hp in C:\Users\hp\Desktop\Kcal-goal)
+2026-12-03T07:57:36.373+02:00  INFO 19936 --- [kcal-goal] [           main] c.k.profile.ProfileGoalsWeightFlowTest   : The following 2 profiles are active: "local", "test"
+2026-12-03T07:57:38.597+02:00  INFO 19936 --- [kcal-goal] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T07:57:38.919+02:00  INFO 19936 --- [kcal-goal] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 296 ms. Found 11 JPA repository interfaces.
+2026-12-03T07:57:40.832+02:00  INFO 19936 --- [kcal-goal] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T07:57:41.613+02:00  INFO 19936 --- [kcal-goal] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@793cef95
+2026-12-03T07:57:41.619+02:00  INFO 19936 --- [kcal-goal] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T07:57:41.673+02:00  INFO 19936 --- [kcal-goal] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/kcalgoal (PostgreSQL 18.4)
+2026-12-03T07:57:41.887+02:00  INFO 19936 --- [kcal-goal] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 7 migrations (execution time 00:00.097s)
+2026-12-03T07:57:41.925+02:00  INFO 19936 --- [kcal-goal] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 7
+2026-12-03T07:57:41.933+02:00  INFO 19936 --- [kcal-goal] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T07:57:42.262+02:00  INFO 19936 --- [kcal-goal] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T07:57:42.734+02:00  INFO 19936 --- [kcal-goal] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-03T07:57:44.420+02:00  INFO 19936 --- [kcal-goal] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T07:57:44.715+02:00  INFO 19936 --- [kcal-goal] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/kcalgoal]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: kcalgoal/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-03T07:57:48.715+02:00  INFO 19936 --- [kcal-goal] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T07:57:48.914+02:00 ERROR 19936 --- [kcal-goal] [           main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+2026-12-03T07:57:48.917+02:00  WARN 19936 --- [kcal-goal] [           main] o.s.w.c.s.GenericWebApplicationContext   : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+2026-12-03T07:57:48.919+02:00  INFO 19936 --- [kcal-goal] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-03T07:57:48.929+02:00  INFO 19936 --- [kcal-goal] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+.\mvnw.cmd : 
+At line:1 char:1
++ .\mvnw.cmd test "-Dtest=ProfileGoalsWeight
+FlowTest#protectedEndpoints ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: 
+    (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommand 
+   Error
+ 
+
+
+============================
+CONDITIONS EVALUATION REPORT
+============================
+
+
+Positive matches:
+-----------------
+
+   AopAutoConfiguration matched:
+      - @ConditionalOnBooleanProperty 
+(spring.aop.auto=true) matched 
+(OnPropertyCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingC
+onfiguration matched:
+      - @ConditionalOnClass found required 
+class 'org.aspectj.weaver.Advice' 
+(OnClassCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingC
+onfiguration.CglibAutoProxyConfiguration 
+matched:
+      - @ConditionalOnBooleanProperty 
+(spring.aop.proxy-target-class=true) 
+matched (OnPropertyCondition)
+
+   ApplicationAvailabilityAutoConfiguration#
+applicationAvailability matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.availability.Applicat
+ionAvailability; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   DataJpaRepositoriesAutoConfiguration 
+matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.data.jpa.reposito
+ry.JpaRepository' (OnClassCondition)
+      - @ConditionalOnBooleanProperty 
+(spring.data.jpa.repositories.enabled=true) 
+matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: 
+javax.sql.DataSource; SearchStrategy: all) 
+found bean 'dataSource'; 
+@ConditionalOnMissingBean (types: org.spring
+framework.data.jpa.repository.support.JpaRep
+ositoryFactoryBean,org.springframework.data.
+jpa.repository.config.JpaRepositoryConfigExt
+ension; SearchStrategy: all) did not find 
+any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+classes 'javax.sql.DataSource', 'org.springf
+ramework.jdbc.datasource.embedded.EmbeddedDa
+tabaseType' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: 
+io.r2dbc.spi.ConnectionFactory; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSou
+rceConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did 
+not; NestedCondition on DataSourceAutoConfig
+uration.PooledDataSourceCondition.PooledData
+SourceAvailable PooledDataSource found 
+supported DataSource; NestedCondition on Dat
+aSourceAutoConfiguration.PooledDataSourceCon
+dition.ExplicitType @ConditionalOnProperty 
+(spring.datasource.type) did not find 
+property 'spring.datasource.type' (DataSourc
+eAutoConfiguration.PooledDataSourceCondition
+)
+      - @ConditionalOnMissingBean (types: ja
+vax.sql.DataSource,javax.sql.XADataSource; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSou
+rceConfiguration#jdbcConnectionDetails 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.jdbc.autoconfigure.Jd
+bcConnectionDetails; SearchStrategy: all) 
+did not find any beans (OnBeanCondition)
+
+   DataSourceConfiguration.Hikari matched:
+      - @ConditionalOnClass found required 
+class 'com.zaxxer.hikari.HikariDataSource' 
+(OnClassCondition)
+      - @ConditionalOnProperty (spring.datas
+ource.type=com.zaxxer.hikari.HikariDataSourc
+e) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: 
+javax.sql.DataSource; SearchStrategy: all) 
+did not find any beans (OnBeanCondition)
+
+   
+DataSourceInitializationAutoConfiguration 
+matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.jdbc.datasource.i
+nit.DatabasePopulator' (OnClassCondition)
+      - SQL InitializationDatabase 
+Initialization default value is EMBEDDED 
+(OnSqlInitializationCondition)
+      - @ConditionalOnSingleCandidate 
+(types: javax.sql.DataSource; 
+SearchStrategy: all) found a single bean 
+'dataSource'; @ConditionalOnMissingBean 
+(types: org.springframework.boot.sql.autocon
+figure.init.ApplicationScriptDatabaseInitial
+izer; SearchStrategy: all) did not find any 
+beans (OnBeanCondition)
+
+   DataSourcePoolMetadataProvidersConfigurat
+ion.HikariPoolDataSourceMetadataProviderConf
+iguration matched:
+      - @ConditionalOnClass found required 
+class 'com.zaxxer.hikari.HikariDataSource' 
+(OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfigura
+tion matched:
+      - @ConditionalOnClass found required 
+classes 'javax.sql.DataSource', 'org.springf
+ramework.jdbc.core.JdbcTemplate', 'org.sprin
+gframework.transaction.TransactionManager' 
+(OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfigura
+tion.JdbcTransactionManagerConfiguration 
+matched:
+      - @ConditionalOnSingleCandidate 
+(types: javax.sql.DataSource; 
+SearchStrategy: all) found a single bean 
+'dataSource' (OnBeanCondition)
+
+   DataWebAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+classes 'org.springframework.data.web.Pageab
+leHandlerMethodArgumentResolver', 'org.sprin
+gframework.web.servlet.config.annotation.Web
+MvcConfigurer' (OnClassCondition)
+      - found 'session' scope 
+(OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: or
+g.springframework.data.web.PageableHandlerMe
+thodArgumentResolver; SearchStrategy: all) 
+did not find any beans (OnBeanCondition)
+
+   
+DataWebAutoConfiguration#pageableCustomizer 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.data.web.config.PageableHa
+ndlerMethodArgumentResolverCustomizer; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   DataWebAutoConfiguration#sortCustomizer 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.data.web.config.SortHandle
+rMethodArgumentResolverCustomizer; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   DataWebAutoConfiguration#springDataWebSet
+tings matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.data.web.config.SpringData
+WebSettings; SearchStrategy: all) did not 
+find any beans (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration 
+matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.web.servlet.Dispa
+tcherServlet' (OnClassCondition)
+      - found 'session' scope 
+(OnWebApplicationCondition)
+
+   DispatcherServletAutoConfiguration.Dispat
+cherServletConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'jakarta.servlet.ServletRegistration' 
+(OnClassCondition)
+      - Default DispatcherServlet did not 
+find dispatcher servlet beans (DispatcherSer
+vletAutoConfiguration.DefaultDispatcherServl
+etCondition)
+
+   DispatcherServletAutoConfiguration.Dispat
+cherServletRegistrationConfiguration 
+matched:
+      - @ConditionalOnClass found required 
+class 'jakarta.servlet.ServletRegistration' 
+(OnClassCondition)
+      - DispatcherServlet Registration did 
+not find servlet registration bean (Dispatch
+erServletAutoConfiguration.DispatcherServlet
+RegistrationCondition)
+
+   DispatcherServletAutoConfiguration.Dispat
+cherServletRegistrationConfiguration#dispatc
+herServletRegistration matched:
+      - @ConditionalOnBean (names: 
+dispatcherServlet types: org.springframework
+.web.servlet.DispatcherServlet; 
+SearchStrategy: all) found bean 
+'dispatcherServlet' (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+classes 'jakarta.servlet.Servlet', 'org.spri
+ngframework.web.servlet.DispatcherServlet' 
+(OnClassCondition)
+      - found 'session' scope 
+(OnWebApplicationCondition)
+
+   ErrorMvcAutoConfiguration#basicErrorContr
+oller matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.webmvc.error.ErrorCon
+troller; SearchStrategy: current) did not 
+find any beans (OnBeanCondition)
+
+   
+ErrorMvcAutoConfiguration#errorAttributes 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.webmvc.error.ErrorAtt
+ributes; SearchStrategy: current) did not 
+find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.DefaultErrorVie
+wResolverConfiguration#conventionErrorViewRe
+solver matched:
+      - @ConditionalOnBean (types: org.sprin
+gframework.web.servlet.DispatcherServlet; 
+SearchStrategy: all) found bean 
+'dispatcherServlet'; 
+@ConditionalOnMissingBean (types: org.spring
+framework.boot.webmvc.autoconfigure.error.Er
+rorViewResolver; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelError
+ViewConfiguration matched:
+      - @ConditionalOnBooleanProperty 
+(spring.web.error.whitelabel.enabled=true) 
+matched (OnPropertyCondition)
+      - ErrorTemplate Missing did not find 
+error template view (ErrorMvcAutoConfigurati
+on.ErrorTemplateMissingCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelError
+ViewConfiguration#beanNameViewResolver 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.web.servlet.view.BeanNameV
+iewResolver; SearchStrategy: all) did not 
+find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelError
+ViewConfiguration#defaultErrorView matched:
+      - @ConditionalOnMissingBean (names: 
+error; SearchStrategy: all) did not find 
+any beans (OnBeanCondition)
+
+   FlywayAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'org.flywaydb.core.Flyway' 
+(OnClassCondition)
+      - @ConditionalOnBooleanProperty 
+(spring.flyway.enabled=true) matched 
+(OnPropertyCondition)
+      - AnyNestedCondition 2 matched 1 did 
+not; NestedCondition on FlywayAutoConfigurat
+ion.FlywayDataSourceCondition.FlywayUrlCondi
+tion @ConditionalOnProperty 
+(spring.flyway.url) did not find property 
+'spring.flyway.url'; NestedCondition on Flyw
+ayAutoConfiguration.FlywayDataSourceConditio
+n.JdbcConnectionDetailsCondition 
+@ConditionalOnBean (types: org.springframewo
+rk.boot.jdbc.autoconfigure.JdbcConnectionDet
+ails; SearchStrategy: all) found bean 
+'jdbcConnectionDetails'; NestedCondition on 
+FlywayAutoConfiguration.FlywayDataSourceCond
+ition.DataSourceBeanCondition 
+@ConditionalOnBean (types: 
+javax.sql.DataSource; SearchStrategy: all) 
+found bean 'dataSource' (FlywayAutoConfigura
+tion.FlywayDataSourceCondition)
+
+   
+FlywayAutoConfiguration.FlywayConfiguration 
+matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.jdbc.support.Jdbc
+Utils' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: 
+org.flywaydb.core.Flyway; SearchStrategy: 
+all) did not find any beans 
+(OnBeanCondition)
+
+   FlywayAutoConfiguration.FlywayConfigurati
+on#flywayConnectionDetails matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.flyway.autoconfigure.
+FlywayConnectionDetails; SearchStrategy: 
+all) did not find any beans 
+(OnBeanCondition)
+
+   FlywayAutoConfiguration.FlywayConfigurati
+on#flywayInitializer matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.flyway.autoconfigure.
+FlywayMigrationInitializer; SearchStrategy: 
+all) did not find any beans 
+(OnBeanCondition)
+
+   FlywayAutoConfiguration.FlywayConfigurati
+on.PostgresqlConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'org.flywaydb.database.postgresql.Post
+greSQLConfigurationExtension' 
+(OnClassCondition)
+
+   HibernateJpaAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+classes 'org.springframework.orm.jpa.LocalCo
+ntainerEntityManagerFactoryBean', 
+'jakarta.persistence.EntityManager', 'org.hi
+bernate.engine.spi.SessionImplementor' 
+(OnClassCondition)
+
+   HibernateJpaConfiguration matched:
+      - @ConditionalOnSingleCandidate 
+(types: javax.sql.DataSource; 
+SearchStrategy: all) found a single bean 
+'dataSource' (OnBeanCondition)
+
+   HttpEncodingAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.web.filter.Charac
+terEncodingFilter' (OnClassCondition)
+      - found 'session' scope 
+(OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty 
+(spring.servlet.encoding.enabled=true) 
+matched (OnPropertyCondition)
+
+   HttpEncodingAutoConfiguration#characterEn
+codingFilter matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.web.filter.CharacterEncodi
+ngFilter; SearchStrategy: all) did not find 
+any beans (OnBeanCondition)
+
+   HttpMessageConvertersAutoConfiguration 
+matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.http.converter.Ht
+tpMessageConverter' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 
+did not; NestedCondition on HttpMessageConve
+rtersAutoConfiguration.NotReactiveWebApplica
+tionCondition.ReactiveWebApplication did 
+not find reactive web application classes (H
+ttpMessageConvertersAutoConfiguration.NotRea
+ctiveWebApplicationCondition)
+
+   HttpMessageConvertersAutoConfiguration.St
+ringHttpMessageConverterConfiguration#string
+HttpMessageConvertersCustomizer matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.http.converter.StringHttpM
+essageConverter; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+class 
+'tools.jackson.databind.json.JsonMapper' 
+(OnClassCondition)
+
+   
+JacksonAutoConfiguration#jacksonJsonMapper 
+matched:
+      - @ConditionalOnMissingBean (types: 
+tools.jackson.databind.json.JsonMapper; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   JacksonAutoConfiguration#jsonFactory 
+matched:
+      - @ConditionalOnMissingBean (types: 
+tools.jackson.core.json.JsonFactory; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   
+JacksonAutoConfiguration#jsonMapperBuilder 
+matched:
+      - @ConditionalOnMissingBean (types: to
+ols.jackson.databind.json.JsonMapper$Builder
+; SearchStrategy: all) did not find any 
+beans (OnBeanCondition)
+
+   JacksonAutoConfiguration.JsonProblemDetai
+lsConfiguration matched:
+      - @ConditionalOnClass found required 
+class 
+'org.springframework.http.ProblemDetail' 
+(OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration
+.JacksonJsonHttpMessageConverterConfiguratio
+n matched:
+      - @ConditionalOnClass found required 
+class 
+'tools.jackson.databind.json.JsonMapper' 
+(OnClassCondition)
+      - @ConditionalOnProperty (spring.http.
+converters.preferred-json-mapper=jackson) 
+matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: 
+tools.jackson.databind.json.JsonMapper; 
+SearchStrategy: all) found bean 
+'jacksonJsonMapper' (OnBeanCondition)
+
+   JacksonHttpMessageConvertersConfiguration
+.JacksonJsonHttpMessageConverterConfiguratio
+n#jacksonJsonHttpMessageConvertersCustomizer
+ matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.http.converter.json.Jackso
+nJsonHttpMessageConverter ignored: org.sprin
+gframework.hateoas.server.mvc.TypeConstraine
+dJacksonJsonHttpMessageConverter,org.springf
+ramework.data.rest.webmvc.alps.AlpsJacksonJs
+onHttpMessageConverter; SearchStrategy: 
+all) did not find any beans 
+(OnBeanCondition)
+
+   JdbcClientAutoConfiguration matched:
+      - @ConditionalOnSingleCandidate 
+(types: org.springframework.jdbc.core.namedp
+aram.NamedParameterJdbcTemplate; 
+SearchStrategy: all) found a single bean 
+'namedParameterJdbcTemplate'; 
+@ConditionalOnMissingBean (types: org.spring
+framework.jdbc.core.simple.JdbcClient; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   JdbcTemplateAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+classes 'javax.sql.DataSource', 'org.springf
+ramework.jdbc.core.JdbcTemplate' 
+(OnClassCondition)
+      - @ConditionalOnSingleCandidate 
+(types: javax.sql.DataSource; 
+SearchStrategy: all) found a single bean 
+'dataSource' (OnBeanCondition)
+
+   JdbcTemplateConfiguration matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.jdbc.core.JdbcOperations; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   
+JpaBaseConfiguration#entityManagerFactory 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.orm.jpa.LocalContainerEnti
+tyManagerFactoryBean,jakarta.persistence.Ent
+ityManagerFactory; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactory
+Builder matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.jpa.EntityManagerFact
+oryBuilder; SearchStrategy: all) did not 
+find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#jpaVendorAdapter 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.orm.jpa.JpaVendorAdapter; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   JpaBaseConfiguration#transactionManager 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.transaction.TransactionMan
+ager; SearchStrategy: all) did not find any 
+beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTy
+pesConfiguration matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.orm.jpa.LocalContainerEnti
+tyManagerFactoryBean,jakarta.persistence.Ent
+ityManagerFactory; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTy
+pesConfiguration#persistenceManagedTypes 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.orm.jpa.persistenceunit.Pe
+rsistenceManagedTypes; SearchStrategy: all) 
+did not find any beans (OnBeanCondition)
+
+   JtaAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'jakarta.transaction.Transaction' 
+(OnClassCondition)
+      - @ConditionalOnBooleanProperty 
+(spring.jta.enabled=true) matched 
+(OnPropertyCondition)
+
+   LifecycleAutoConfiguration#defaultLifecyc
+leProcessor matched:
+      - @ConditionalOnMissingBean (names: 
+lifecycleProcessor; SearchStrategy: 
+current) did not find any beans 
+(OnBeanCondition)
+
+   MessageSourceAutoConfiguration#resourceBa
+sedMessageSourceConfigurer matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.autoconfigure.context
+.ResourceBasedMessageSourceConfigurer; 
+SearchStrategy: current) did not find any 
+beans (OnBeanCondition)
+
+   MockMvcAutoConfiguration matched:
+      - found 'session' scope 
+(OnWebApplicationCondition)
+
+   MockMvcConfiguration#mockMvc matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.test.web.servlet.MockMvc; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   MockMvcConfiguration#mockMvcBuilder 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.test.web.servlet.MockMvcBu
+ilder; SearchStrategy: all) did not find 
+any beans (OnBeanCondition)
+
+   MockMvcTesterConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'org.assertj.core.api.Assert' 
+(OnClassCondition)
+
+   MockMvcTesterConfiguration#mockMvcTester 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.test.web.servlet.assertj.M
+ockMvcTester; SearchStrategy: all) did not 
+find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+classes 'jakarta.servlet.Servlet', 'org.spri
+ngframework.web.multipart.support.StandardSe
+rvletMultipartResolver', 
+'jakarta.servlet.MultipartConfigElement' 
+(OnClassCondition)
+      - found 'session' scope 
+(OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty 
+(spring.servlet.multipart.enabled=true) 
+matched (OnPropertyCondition)
+
+   MultipartAutoConfiguration#multipartConfi
+gElement matched:
+      - @ConditionalOnMissingBean (types: 
+jakarta.servlet.MultipartConfigElement; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   MultipartAutoConfiguration#multipartResol
+ver matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.web.multipart.MultipartRes
+olver; SearchStrategy: all) did not find 
+any beans (OnBeanCondition)
+
+   NamedParameterJdbcTemplateConfiguration 
+matched:
+      - @ConditionalOnSingleCandidate 
+(types: 
+org.springframework.jdbc.core.JdbcTemplate; 
+SearchStrategy: all) found a single bean 
+'jdbcTemplate'; @ConditionalOnMissingBean 
+(types: org.springframework.jdbc.core.namedp
+aram.NamedParameterJdbcOperations; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   PersistenceExceptionTranslationAutoConfig
+uration matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.dao.annotation.Pe
+rsistenceExceptionTranslationPostProcessor' 
+(OnClassCondition)
+
+   PersistenceExceptionTranslationAutoConfig
+uration#persistenceExceptionTranslationPostP
+rocessor matched:
+      - @ConditionalOnBooleanProperty (sprin
+g.persistence.exceptiontranslation.enabled=t
+rue) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: or
+g.springframework.dao.annotation.Persistence
+ExceptionTranslationPostProcessor; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   PropertyPlaceholderAutoConfiguration#prop
+ertySourcesPlaceholderConfigurer matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.context.support.PropertySo
+urcesPlaceholderConfigurer; SearchStrategy: 
+current) did not find any beans 
+(OnBeanCondition)
+
+   SslAutoConfiguration#sslBundleRegistry 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.ssl.SslBundleRegistry
+,org.springframework.boot.ssl.SslBundles; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   TaskExecutionAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.scheduling.concur
+rent.ThreadPoolTaskExecutor' 
+(OnClassCondition)
+
+   TaskExecutorConfigurations.AsyncConfigure
+rConfiguration matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.scheduling.annotation.Asyn
+cConfigurer; SearchStrategy: all) did not 
+find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTas
+kExecutorBuilderConfiguration#simpleAsyncTas
+kExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.task.SimpleAsyncTaskE
+xecutorBuilder; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found 
+PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorCo
+nfiguration matched:
+      - AnyNestedCondition 1 matched 1 did 
+not; NestedCondition on TaskExecutorConfigur
+ations.OnExecutorCondition.ModelCondition 
+@ConditionalOnProperty 
+(spring.task.execution.mode=force) did not 
+find property 'spring.task.execution.mode'; 
+NestedCondition on TaskExecutorConfiguration
+s.OnExecutorCondition.ExecutorBeanCondition 
+@ConditionalOnMissingBean (types: 
+java.util.concurrent.Executor; 
+SearchStrategy: all) did not find any beans 
+(TaskExecutorConfigurations.OnExecutorCondit
+ion)
+
+   TaskExecutorConfigurations.TaskExecutorCo
+nfiguration#applicationTaskExecutor matched:
+      - @ConditionalOnThreading found 
+PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.ThreadPoolTask
+ExecutorBuilderConfiguration#threadPoolTaskE
+xecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.task.ThreadPoolTaskEx
+ecutorBuilder; SearchStrategy: all) did not 
+find any beans (OnBeanCondition)
+
+   TaskSchedulingAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.scheduling.concur
+rent.ThreadPoolTaskScheduler' 
+(OnClassCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncT
+askSchedulerBuilderConfiguration#simpleAsync
+TaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.task.SimpleAsyncTaskS
+chedulerBuilder; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found 
+PLATFORM (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.ThreadPoolTa
+skSchedulerBuilderConfiguration#threadPoolTa
+skSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.task.ThreadPoolTaskSc
+hedulerBuilder; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   TomcatServletWebServerAutoConfiguration 
+matched:
+      - @ConditionalOnClass found required 
+classes 'jakarta.servlet.ServletRequest', 
+'org.apache.catalina.startup.Tomcat', 
+'org.apache.coyote.UpgradeProtocol', 'org.sp
+ringframework.boot.tomcat.servlet.TomcatServ
+letWebServerFactory' (OnClassCondition)
+      - found 'session' scope 
+(OnWebApplicationCondition)
+
+   TomcatServletWebServerAutoConfiguration#t
+omcatServletWebServerFactory matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.web.server.servlet.Se
+rvletWebServerFactory; SearchStrategy: 
+current) did not find any beans 
+(OnBeanCondition)
+
+   TransactionAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.transaction.Platf
+ormTransactionManager' (OnClassCondition)
+
+   TransactionAutoConfiguration.EnableTransa
+ctionManagementConfiguration matched:
+      - @ConditionalOnBean (types: org.sprin
+gframework.transaction.TransactionManager; 
+SearchStrategy: all) found bean 
+'transactionManager'; 
+@ConditionalOnMissingBean (types: org.spring
+framework.transaction.annotation.AbstractTra
+nsactionManagementConfiguration; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransa
+ctionManagementConfiguration.CglibAutoProxyC
+onfiguration matched:
+      - @ConditionalOnBooleanProperty 
+(spring.aop.proxy-target-class=true) 
+matched (OnPropertyCondition)
+
+   TransactionAutoConfiguration.TransactionT
+emplateConfiguration matched:
+      - @ConditionalOnSingleCandidate 
+(types: org.springframework.transaction.Plat
+formTransactionManager; SearchStrategy: 
+all) found a single bean 
+'transactionManager' (OnBeanCondition)
+
+   TransactionAutoConfiguration.TransactionT
+emplateConfiguration#transactionTemplate 
+matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.transaction.support.Transa
+ctionOperations; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   TransactionManagerCustomizationAutoConfig
+uration matched:
+      - @ConditionalOnClass found required 
+class 'org.springframework.transaction.Platf
+ormTransactionManager' (OnClassCondition)
+
+   TransactionManagerCustomizationAutoConfig
+uration#platformTransactionManagerCustomizer
+s matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.boot.transaction.autoconfi
+gure.TransactionManagerCustomizers; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   ValidationAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+class 'jakarta.validation.executable.Executa
+bleValidator' (OnClassCondition)
+      - @ConditionalOnResource found 
+location classpath:META-INF/services/jakarta
+.validation.spi.ValidationProvider 
+(OnResourceCondition)
+
+   ValidationAutoConfiguration#defaultValida
+tor matched:
+      - @ConditionalOnMissingBean (types: 
+jakarta.validation.Validator; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   ValidationAutoConfiguration#methodValidat
+ionPostProcessor matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.validation.beanvalidation.
+MethodValidationPostProcessor; 
+SearchStrategy: current) did not find any 
+beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required 
+classes 'jakarta.servlet.Servlet', 'org.spri
+ngframework.web.servlet.DispatcherServlet', 
+'org.springframework.web.servlet.config.anno
+tation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope 
+(OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: or
+g.springframework.web.servlet.config.annotat
+ion.WebMvcConfigurationSupport; 
+SearchStrategy: all) did not find any beans 
+(OnBeanCondition)
+
+   
+WebMvcAutoConfiguration#formContentFilter 
+matched:
+      - @ConditionalOnBooleanProperty (sprin
+g.mvc.formcontent.filter.enabled=true) 
+matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: or
+g.springframework.web.filter.FormContentFilt
+er; SearchStrategy: all) did not find any 
+beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfi
+guration#flashMapManager matched:
+      - @ConditionalOnMissingBean (names: 
+flashMapManager; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfi
+guration#localeResolver matched:
+      - @ConditionalOnMissingBean (names: 
+localeResolver; SearchStrategy: all) did 
+not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfi
+guration#viewNameTranslator matched:
+      - @ConditionalOnMissingBean (names: 
+viewNameTranslator; SearchStrategy: all) 
+did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigu
+rationAdapter#defaultViewResolver matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.web.servlet.view.InternalR
+esourceViewResolver; SearchStrategy: all) 
+did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigu
+rationAdapter#requestContextFilter matched:
+      - @ConditionalOnMissingBean (types: or
+g.springframework.web.context.request.Reques
+tContextListener,org.springframework.web.fil
+ter.RequestContextFilter; SearchStrategy: 
+all) did not find any beans 
+(OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigu
+rationAdapter#viewResolver matched:
+      - @ConditionalOnBean (types: org.sprin
+gframework.web.servlet.ViewResolver; 
+SearchStrategy: all) found beans 
+'defaultViewResolver', 
+'beanNameViewResolver', 'mvcViewResolver'; 
+@ConditionalOnMissingBean (names: 
+viewResolver types: org.springframework.web.
+servlet.view.ContentNegotiatingViewResolver;
+ SearchStrategy: all) did not find any 
+beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   AopAutoConfiguration.AspectJAutoProxyingC
+onfiguration.JdkDynamicAutoProxyConfiguratio
+n:
+      Did not match:
+         - @ConditionalOnBooleanProperty 
+(spring.aop.proxy-target-class=false) did 
+not find property 
+'spring.aop.proxy-target-class' 
+(OnPropertyCondition)
+
+   AopAutoConfiguration.ClassProxyingConfigu
+ration:
+      Did not match:
+         - @ConditionalOnMissingClass found 
+unwanted class 'org.aspectj.weaver.Advice' 
+(OnClassCondition)
+
+   DataJpaRepositoriesAutoConfiguration#enti
+tyManagerFactoryBootstrapExecutorCustomizer:
+      Did not match:
+         - @ConditionalOnProperty (spring.da
+ta.jpa.repositories.bootstrap-mode=deferred)
+ did not find property 'spring.data.jpa.repo
+sitories.bootstrap-mode' 
+(OnPropertyCondition)
+
+   DataRepositoryMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean did not find 
+required type 'io.micrometer.core.instrument
+.MeterRegistry' (OnBeanCondition)
+
+   DataSourceAutoConfiguration.EmbeddedDatab
+aseConfiguration:
+      Did not match:
+         - EmbeddedDataSource 
+spring.datasource.url is set (DataSourceAuto
+Configuration.EmbeddedDatabaseCondition)
+
+   DataSourceCheckpointRestoreConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.crac.Resource' 
+(OnClassCondition)
+
+   DataSourceConfiguration.Dbcp2:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 
+'org.apache.commons.dbcp2.BasicDataSource' 
+(OnClassCondition)
+
+   DataSourceConfiguration.Generic:
+      Did not match:
+         - @ConditionalOnProperty 
+(spring.datasource.type) did not find 
+property 'spring.datasource.type' 
+(OnPropertyCondition)
+
+   DataSourceConfiguration.OracleUcp:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required classes 
+'oracle.ucp.jdbc.PoolDataSourceImpl', 
+'oracle.jdbc.OracleConnection' 
+(OnClassCondition)
+
+   DataSourceConfiguration.Tomcat:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 
+'org.apache.tomcat.jdbc.pool.DataSource' 
+(OnClassCondition)
+
+   DataSourceHealthContributorAutoConfigurat
+ion:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.hea
+lth.autoconfigure.contributor.ConditionalOnE
+nabledHealthIndicator' (OnClassCondition)
+
+   DataSourceJmxConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty 
+(spring.jmx.enabled=true) found different 
+value in property 'spring.jmx.enabled' 
+(OnPropertyCondition)
+
+   DataSourcePoolMetadataProvidersConfigurat
+ion.CommonsDbcp2PoolDataSourceMetadataProvid
+erConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 
+'org.apache.commons.dbcp2.BasicDataSource' 
+(OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfigurat
+ion.OracleUcpPoolDataSourceMetadataProviderC
+onfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required classes 
+'oracle.ucp.jdbc.PoolDataSource', 
+'oracle.jdbc.OracleConnection' 
+(OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfigurat
+ion.TomcatDataSourcePoolMetadataProviderConf
+iguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 
+'org.apache.tomcat.jdbc.pool.DataSource' 
+(OnClassCondition)
+
+   DataSourcePoolMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'io.micrometer.core.instrumen
+t.MeterRegistry' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfigura
+tion.JdbcTransactionManagerConfiguration#tra
+nsactionManager:
+      Did not match:
+         - @ConditionalOnMissingBean 
+(types: org.springframework.transaction.Tran
+sactionManager; SearchStrategy: all) found 
+beans of type 'org.springframework.transacti
+on.TransactionManager' transactionManager 
+(OnBeanCondition)
+
+   DispatcherServletAutoConfiguration.Dispat
+cherServletConfiguration#multipartResolver:
+      Did not match:
+         - @ConditionalOnBean (types: org.sp
+ringframework.web.multipart.MultipartResolve
+r; SearchStrategy: all) did not find any 
+beans of type org.springframework.web.multip
+art.MultipartResolver (OnBeanCondition)
+
+   FlywayAutoConfiguration.FlywayConfigurati
+on.OracleConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.flywaydb.database.oracle
+.OracleConfigurationExtension' 
+(OnClassCondition)
+
+   FlywayAutoConfiguration.FlywayConfigurati
+on.SqlServerConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.flywaydb.database.sqlser
+ver.SQLServerConfigurationExtension' 
+(OnClassCondition)
+
+   FlywayEndpointAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.act
+uate.autoconfigure.endpoint.condition.Condit
+ionalOnAvailableEndpoint' (OnClassCondition)
+
+   GsonHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'com.google.gson.Gson' 
+(OnClassCondition)
+
+   HibernateMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'io.micrometer.core.instrumen
+t.MeterRegistry' (OnClassCondition)
+
+   Jackson2HttpMessageConvertersConfiguratio
+n.MappingJackson2HttpMessageConverterConfigu
+ration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'com.fasterxml.jackson.databi
+nd.ObjectMapper' (OnClassCondition)
+
+   Jackson2HttpMessageConvertersConfiguratio
+n.MappingJackson2XmlHttpMessageConverterConf
+iguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'com.fasterxml.jackson.datafo
+rmat.xml.XmlMapper' (OnClassCondition)
+
+   
+JacksonAutoConfiguration.CborConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 
+'tools.jackson.dataformat.cbor.CBORMapper' 
+(OnClassCondition)
+
+   
+JacksonAutoConfiguration.XmlConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 
+'tools.jackson.dataformat.xml.XmlMapper' 
+(OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration
+.JacksonXmlHttpMessageConverterConfiguration
+:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 
+'tools.jackson.dataformat.xml.XmlMapper' 
+(OnClassCondition)
+
+   JmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty 
+(spring.jmx.enabled=true) found different 
+value in property 'spring.jmx.enabled' 
+(OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found 
+required class 'org.springframework.jmx.expo
+rt.MBeanExporter' (OnClassCondition)
+
+   JndiDataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnProperty 
+(spring.datasource.jndi-name) did not find 
+property 'spring.datasource.jndi-name' 
+(OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found 
+required classes 'javax.sql.DataSource', 'or
+g.springframework.jdbc.datasource.embedded.E
+mbeddedDatabaseType' (OnClassCondition)
+
+   JndiJtaConfiguration:
+      Did not match:
+         - @ConditionalOnJndi JNDI 
+environment is not available 
+(OnJndiCondition)
+      Matched:
+         - @ConditionalOnClass found 
+required class 'org.springframework.transact
+ion.jta.JtaTransactionManager' 
+(OnClassCondition)
+
+   JpaBaseConfiguration.JpaWebConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty 
+(spring.jpa.open-in-view=true) found 
+different value in property 
+'spring.jpa.open-in-view' 
+(OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found 
+required class 'org.springframework.web.serv
+let.config.annotation.WebMvcConfigurer' 
+(OnClassCondition)
+         - found 'session' scope 
+(OnWebApplicationCondition)
+
+   JsonbHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'jakarta.json.bind.Jsonb' 
+(OnClassCondition)
+
+   KotlinSerializationHttpMessageConvertersC
+onfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required classes 
+'kotlinx.serialization.Serializable', 
+'kotlinx.serialization.json.Json' 
+(OnClassCondition)
+
+   LazyConnectionDataSourceConfiguration:
+      Did not match:
+         - @ConditionalOnProperty 
+(spring.datasource.connection-fetch=lazy) 
+did not find property 
+'spring.datasource.connection-fetch' 
+(OnPropertyCondition)
+
+   MessageSourceAutoConfiguration#messageSou
+rce:
+      Did not match:
+         - ResourceBundle did not find 
+bundle with basename messages (MessageSource
+AutoConfiguration.ResourceBundleCondition)
+
+   
+MockMvcAutoConfiguration#dispatcherServlet:
+      Did not match:
+         - @ConditionalOnMissingBean 
+(types: org.springframework.web.servlet.Disp
+atcherServlet; SearchStrategy: all) found 
+beans of type 'org.springframework.web.servl
+et.DispatcherServlet' dispatcherServlet 
+(OnBeanCondition)
+
+   MockMvcAutoConfiguration#dispatcherServle
+tPath:
+      Did not match:
+         - @ConditionalOnMissingBean 
+(types: org.springframework.boot.webmvc.auto
+configure.DispatcherServletPath; 
+SearchStrategy: all) found beans of type 'or
+g.springframework.boot.webmvc.autoconfigure.
+DispatcherServletPath' 
+dispatcherServletRegistration 
+(OnBeanCondition)
+
+   MockMvcWebClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.htmlunit.WebClient' 
+(OnClassCondition)
+
+   MockMvcWebDriverAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.openqa.selenium.htmlunit
+.HtmlUnitDriver' (OnClassCondition)
+
+   ProjectInfoAutoConfiguration#buildPropert
+ies:
+      Did not match:
+         - @ConditionalOnResource did not 
+find resource '${spring.info.build.location:
+classpath:META-INF/build-info.properties}' 
+(OnResourceCondition)
+
+   
+ProjectInfoAutoConfiguration#gitProperties:
+      Did not match:
+         - GitResource did not find git 
+info at classpath:git.properties (ProjectInf
+oAutoConfiguration.GitResourceAvailableCondi
+tion)
+
+   ServletHttpExchangesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean did not find 
+required type 'org.springframework.boot.actu
+ate.web.exchanges.HttpExchangeRepository' 
+(OnBeanCondition)
+
+   
+ServletManagementContextAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.act
+uate.autoconfigure.endpoint.web.WebEndpointP
+roperties' (OnClassCondition)
+
+   ServletMappingsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.act
+uate.autoconfigure.endpoint.condition.Condit
+ionalOnAvailableEndpoint' (OnClassCondition)
+
+   ServletWebServerConfiguration#forwardedHe
+aderFilter:
+      Did not match:
+         - 
+@ConditionalOnForwardedHeaderStrategy did 
+not find forwarded header strategy 
+FRAMEWORK 
+(OnForwardedHeaderStrategyCondition)
+
+   
+SpringApplicationAdminJmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty 
+(spring.application.admin.enabled=true) did 
+not find property 
+'spring.application.admin.enabled' 
+(OnPropertyCondition)
+
+   TaskExecutorConfigurations.AsyncConfigure
+rWrapperConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.sp
+ringframework.scheduling.annotation.AsyncCon
+figurer; SearchStrategy: all) did not find 
+any beans of type org.springframework.schedu
+ling.annotation.AsyncConfigurer 
+(OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTas
+kExecutorBuilderConfiguration#simpleAsyncTas
+kExecutorBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean 
+(types: org.springframework.boot.task.Simple
+AsyncTaskExecutorBuilder; SearchStrategy: 
+all) found beans of type 'org.springframewor
+k.boot.task.SimpleAsyncTaskExecutorBuilder' 
+simpleAsyncTaskExecutorBuilder 
+(OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorCo
+nfiguration#applicationTaskExecutorVirtualTh
+reads:
+      Did not match:
+         - @ConditionalOnThreading did not 
+find VIRTUAL (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorCo
+ntextPropagationConfiguration:
+      Did not match:
+2026-12-03T07:57:48.967+02:00  INFO 19936 --- [kcal-goal] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-03T07:57:48.996+02:00 ERROR 19936 --- [kcal-goal] [           main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1828) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:346) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:344) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:203) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:978) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:622) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:742) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:431) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$2(SpringBootContextLoader.java:143) ~[spring-boot-test-4.2.0.jar:4.2.0]
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58) ~[spring-core-7.1.0.jar:7.1.0]
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46) ~[spring-core-7.1.0.jar:7.1.0]
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1454) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:588) ~[spring-boot-test-4.2.0.jar:4.2.0]
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:143) ~[spring-boot-test-4.2.0.jar:4.2.0]
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:102) ~[spring-boot-test-4.2.0.jar:4.2.0]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:247) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:167) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.cache.DefaultContextCache.put(DefaultContextCache.java:214) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:160) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:128) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:245) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$1(ClassBasedTestDescriptor.java:423) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:428) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$0(ClassBasedTestDescriptor.java:422) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:197) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214) ~[na:na]
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1724) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632) ~[na:na]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:422) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$0(ClassBasedTestDescriptor.java:334) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:333) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$1(ClassBasedTestDescriptor.java:322) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at java.base/java.util.Optional.orElseGet(Optional.java:368) ~[na:na]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$0(ClassBasedTestDescriptor.java:321) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:27) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:127) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:126) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:70) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$0(NodeTestTask.java:144) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:144) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:110) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+         - @ConditionalOnClass did not find 
+required class 
+'io.micrometer.context.ContextSnapshot' 
+(OnClassCondition)
+
+   TaskSchedulingAutoConfiguration#scheduled
+BeanLazyInitializationExcludeFilter:
+      Did not match:
+         - @ConditionalOnBean (names: org.sp
+ringframework.scheduling.config.internalSche
+duledAnnotationProcessor; SearchStrategy: 
+all) did not find any beans named org.spring
+framework.scheduling.config.internalSchedule
+dAnnotationProcessor (OnBeanCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncT
+askSchedulerBuilderConfiguration#simpleAsync
+TaskSchedulerBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean 
+(types: org.springframework.boot.task.Simple
+AsyncTaskSchedulerBuilder; SearchStrategy: 
+all) found beans of type 'org.springframewor
+k.boot.task.SimpleAsyncTaskSchedulerBuilder'
+ simpleAsyncTaskSchedulerBuilder 
+(OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedule
+rConfiguration:
+      Did not match:
+         - @ConditionalOnBean (names: org.sp
+ringframework.scheduling.config.internalSche
+duledAnnotationProcessor; SearchStrategy: 
+all) did not find any beans named org.spring
+framework.scheduling.config.internalSchedule
+dAnnotationProcessor (OnBeanCondition)
+
+   TomcatMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'io.micrometer.core.instrumen
+t.binder.tomcat.TomcatMetrics' 
+(OnClassCondition)
+
+   TomcatReactiveManagementContextAutoConfig
+uration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.act
+uate.autoconfigure.web.server.ManagementCont
+extFactory' (OnClassCondition)
+
+   TomcatReactiveWebServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnWebApplication did 
+not find reactive web application classes 
+(OnWebApplicationCondition)
+
+   TomcatServletManagementContextAutoConfigu
+ration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.act
+uate.autoconfigure.web.server.ManagementCont
+extFactory' (OnClassCondition)
+
+   TomcatServletWebServerAutoConfiguration#t
+omcatForwardedHeaderFilterCustomizer:
+      Did not match:
+         - 
+@ConditionalOnForwardedHeaderStrategy did 
+not find forwarded header strategy 
+FRAMEWORK 
+(OnForwardedHeaderStrategyCondition)
+
+   TomcatWebServerConfiguration:
+      Did not match:
+         - Application is deployed as a WAR 
+file. (OnWarDeploymentCondition)
+
+   TransactionAutoConfiguration#transactiona
+lOperator:
+      Did not match:
+         - @ConditionalOnSingleCandidate 
+(types: org.springframework.transaction.Reac
+tiveTransactionManager; SearchStrategy: 
+all) did not find any beans 
+(OnBeanCondition)
+
+   TransactionAutoConfiguration.AspectJTrans
+actionManagementConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.sp
+ringframework.transaction.aspectj.AbstractTr
+ansactionAspect; SearchStrategy: all) did 
+not find any beans of type org.springframewo
+rk.transaction.aspectj.AbstractTransactionAs
+pect (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransa
+ctionManagementConfiguration.JdkDynamicAutoP
+roxyConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty 
+(spring.aop.proxy-target-class=false) did 
+not find property 
+'spring.aop.proxy-target-class' 
+(OnPropertyCondition)
+
+   WebMvcAutoConfiguration#hiddenHttpMethodF
+ilter:
+      Did not match:
+         - @ConditionalOnBooleanProperty (sp
+ring.mvc.hiddenmethod.filter.enabled=true) 
+did not find property 
+'spring.mvc.hiddenmethod.filter.enabled' 
+(OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ProblemDetailsErr
+orHandlingConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty 
+(spring.mvc.problemdetails.enabled=true) 
+did not find property 
+'spring.mvc.problemdetails.enabled' 
+(OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ResourceChainCust
+omizerConfiguration:
+      Did not match:
+         - 
+@ConditionalOnEnabledResourceChain did not 
+find class org.webjars.WebJarVersionLocator 
+(OnEnabledResourceChainCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigu
+rationAdapter#beanNameViewResolver:
+      Did not match:
+         - @ConditionalOnMissingBean 
+(types: org.springframework.web.servlet.view
+.BeanNameViewResolver; SearchStrategy: all) 
+found beans of type 'org.springframework.web
+.servlet.view.BeanNameViewResolver' 
+beanNameViewResolver (OnBeanCondition)
+
+   WebMvcHealthEndpointExtensionAutoConfigur
+ation:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.hea
+lth.actuate.endpoint.HealthEndpoint' 
+(OnClassCondition)
+
+   WebMvcMappingsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.act
+uate.autoconfigure.endpoint.condition.Condit
+ionalOnAvailableEndpoint' (OnClassCondition)
+
+   WebMvcObservationAutoConfiguration:
+      Did not match:
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:256) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:228) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:189) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:109) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:168) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:137) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:126) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:71) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:66) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:65) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:71) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125) ~[surefire-api-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:334) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:304) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:251) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:409) ~[surefire-booter-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:190) ~[surefire-booter-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:547) ~[surefire-booter-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:535) ~[surefire-booter-3.6.1.jar:3.6.1]
+Caused by: jakarta.persistence.PersistenceException: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:452) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:416) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1875) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1824) ~[spring-beans-7.1.0.jar:7.1.0]
+	... 106 common frames omitted
+Caused by: org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.validateTable(AbstractSchemaValidator.java:141) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.internal.GroupedSchemaValidatorImpl.validateTables(GroupedSchemaValidatorImpl.java:42) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.performValidation(AbstractSchemaValidator.java:97) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.doValidation(AbstractSchemaValidator.java:75) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:278) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$1(SchemaManagementToolCoordinator.java:101) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1430) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:100) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:35) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:33) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:327) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.internal.SessionFactoryRegistry.instantiateSessionFactory(SessionFactoryRegistry.java:64) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:458) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1452) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:440) ~[spring-orm-7.1.0.jar:7.1.0]
+	... 110 common frames omitted
+
+2026-12-03T07:57:49.015+02:00  WARN 19936 --- [kcal-goal] [           main] o.s.test.context.TestContextManager      : Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.kcalgoal.profile.ProfileGoalsWeightFlowTest@77e42cbf]
+
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@7aaf0f0a testClass = com.kcalgoal.profile.ProfileGoalsWeightFlowTest, locations = [], classes = [com.kcalgoal.KcalGoalApplication], contextInitializerClasses = [], activeProfiles = ["local", "test"], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [[ImportsContextCustomizer@638b05fb key = [org.springframework.boot.webmvc.test.autoconfigure.MockMvcWebDriverAutoConfiguration, org.springframework.boot.webmvc.test.autoconfigure.MockMvcWebClientAutoConfiguration, org.springframework.boot.webmvc.test.autoconfigure.MockMvcAutoConfiguration]], org.springframework.boot.test.context.PropertyMappingContextCustomizer@2d298995, org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@41fe9859, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@3e2822, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@1849db1a, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.webmvc.test.autoconfigure.WebDriverContextCustomizer@5f4d427e, org.springframework.boot.web.server.context.SpringBootTestRandomPortContextCustomizer@5d5d9e5, org.springframework.boot.test.context.SpringBootTestAnnotation@c80807d7], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:195) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.cache.DefaultContextCache.put(DefaultContextCache.java:214) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:160) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:128) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:245) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$1(ClassBasedTestDescriptor.java:423) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:428) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$0(ClassBasedTestDescriptor.java:422) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:197) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214) ~[na:na]
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1724) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265) ~[na:na]
+         - @ConditionalOnClass did not find 
+required class 'org.springframework.boot.mic
+rometer.observation.autoconfigure.Observatio
+nProperties' (OnClassCondition)
+
+   XADataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.sp
+ringframework.boot.jdbc.XADataSourceWrapper;
+ SearchStrategy: all) did not find any 
+beans of type org.springframework.boot.jdbc.
+XADataSourceWrapper (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found 
+required classes 'javax.sql.DataSource', 
+'jakarta.transaction.TransactionManager', 'o
+rg.springframework.jdbc.datasource.embedded.
+EmbeddedDatabaseType' (OnClassCondition)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632) ~[na:na]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:422) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$0(ClassBasedTestDescriptor.java:334) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:333) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$1(ClassBasedTestDescriptor.java:322) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at java.base/java.util.Optional.orElseGet(Optional.java:368) ~[na:na]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$0(ClassBasedTestDescriptor.java:321) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:27) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:127) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:126) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:70) ~[junit-jupiter-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$0(NodeTestTask.java:144) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:144) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:110) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58) ~[junit-platform-engine-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:256) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:228) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:189) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:109) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:168) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:137) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:126) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:71) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:66) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:65) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:71) ~[junit-platform-launcher-6.1.3.jar:6.1.3]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125) ~[surefire-api-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:334) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:304) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:251) ~[surefire-junit-platform-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:409) ~[surefire-booter-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:190) ~[surefire-booter-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:547) ~[surefire-booter-3.6.1.jar:3.6.1]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:535) ~[surefire-booter-3.6.1.jar:3.6.1]
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1828) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:346) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:344) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:203) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:978) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:622) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:742) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:431) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$2(SpringBootContextLoader.java:143) ~[spring-boot-test-4.2.0.jar:4.2.0]
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58) ~[spring-core-7.1.0.jar:7.1.0]
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    org.springframework.boot.autoconfigure.c
+ontext.ConfigurationPropertiesAutoConfigurat
+ion
+
+    org.springframework.boot.autoconfigure.s
+sl.SslAutoConfiguration
+
+    org.springframework.boot.autoconfigure.c
+ontext.LifecycleAutoConfiguration
+
+    org.springframework.boot.autoconfigure.c
+ontext.PropertyPlaceholderAutoConfiguration
+
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46) ~[spring-core-7.1.0.jar:7.1.0]
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1454) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:588) ~[spring-boot-test-4.2.0.jar:4.2.0]
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:143) ~[spring-boot-test-4.2.0.jar:4.2.0]
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:102) ~[spring-boot-test-4.2.0.jar:4.2.0]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:247) ~[spring-test-7.1.0.jar:7.1.0]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:167) ~[spring-test-7.1.0.jar:7.1.0]
+	... 86 common frames omitted
+Caused by: jakarta.persistence.PersistenceException: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:452) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:416) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1875) ~[spring-beans-7.1.0.jar:7.1.0]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1824) ~[spring-beans-7.1.0.jar:7.1.0]
+	... 106 common frames omitted
+Caused by: org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.validateTable(AbstractSchemaValidator.java:141) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.internal.GroupedSchemaValidatorImpl.validateTables(GroupedSchemaValidatorImpl.java:42) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.performValidation(AbstractSchemaValidator.java:97) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.doValidation(AbstractSchemaValidator.java:75) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:278) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$1(SchemaManagementToolCoordinator.java:101) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1430) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:100) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:35) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:33) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:327) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.internal.SessionFactoryRegistry.instantiateSessionFactory(SessionFactoryRegistry.java:64) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:458) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1452) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.1.0.jar:7.1.0]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:440) ~[spring-orm-7.1.0.jar:7.1.0]
+	... 110 common frames omitted
+
+    org.springframework.boot.autoconfigure.c
+ontext.MessageSourceAutoConfiguration
+
+    org.springframework.boot.autoconfigure.a
+vailability.ApplicationAvailabilityAutoConfi
+guration
+
+    org.springframework.boot.autoconfigure.i
+nfo.ProjectInfoAutoConfiguration
+
+
+
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 14.63 s <<< FAILURE! -- in com.kcalgoal.profile.ProfileGoalsWeightFlowTest
+[ERROR] com.kcalgoal.profile.ProfileGoalsWeightFlowTest.protectedEndpointsNeedLogin -- Time elapsed: 0.025 s <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@7aaf0f0a testClass = com.kcalgoal.profile.ProfileGoalsWeightFlowTest, locations = [], classes = [com.kcalgoal.KcalGoalApplication], contextInitializerClasses = [], activeProfiles = ["local", "test"], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [[ImportsContextCustomizer@638b05fb key = [org.springframework.boot.webmvc.test.autoconfigure.MockMvcWebDriverAutoConfiguration, org.springframework.boot.webmvc.test.autoconfigure.MockMvcWebClientAutoConfiguration, org.springframework.boot.webmvc.test.autoconfigure.MockMvcAutoConfiguration]], org.springframework.boot.test.context.PropertyMappingContextCustomizer@2d298995, org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@41fe9859, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@3e2822, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@1849db1a, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.webmvc.test.autoconfigure.WebDriverContextCustomizer@5f4d427e, org.springframework.boot.web.server.context.SpringBootTestRandomPortContextCustomizer@5d5d9e5, org.springframework.boot.test.context.SpringBootTestAnnotation@c80807d7], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:195)
+	at org.springframework.test.context.cache.DefaultContextCache.put(DefaultContextCache.java:214)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:160)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:128)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:245)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1724)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at java.base/java.util.Optional.orElseGet(Optional.java:368)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1828)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:346)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:344)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:203)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:978)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:622)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:742)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:431)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$2(SpringBootContextLoader.java:143)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1454)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:588)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:143)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:102)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:247)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:167)
+	... 21 more
+Caused by: jakarta.persistence.PersistenceException: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:452)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:416)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1875)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1824)
+	... 41 more
+Caused by: org.hibernate.tool.schema.spi.SchemaManagementException: Schema validation: missing column [carbsg] in table [diary_entries]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.validateTable(AbstractSchemaValidator.java:141)
+	at org.hibernate.tool.schema.internal.GroupedSchemaValidatorImpl.validateTables(GroupedSchemaValidatorImpl.java:42)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.performValidation(AbstractSchemaValidator.java:97)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.doValidation(AbstractSchemaValidator.java:75)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:278)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$1(SchemaManagementToolCoordinator.java:101)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1430)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:100)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:35)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:33)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:327)
+	at org.hibernate.internal.SessionFactoryRegistry.instantiateSessionFactory(SessionFactoryRegistry.java:64)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:458)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1452)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:440)
+	... 45 more
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   ProfileGoalsWeightFlowTest.protectedEndpointsNeedLogin ╗ IllegalState Failed to load ApplicationContext for [WebMergedContextConfiguration@7aaf0f0a testClass = com.kcalgoal.profile.ProfileGoalsWeightFlowTest, locations = [], classes = [com.kcalgoal.KcalGoalApplication], contextInitializerClasses = [], activeProfiles = ["local", "test"], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [[ImportsContextCustomizer@638b05fb key = [org.springframework.boot.webmvc.test.autoconfigure.MockMvcWebDriverAutoConfiguration, org.springframework.boot.webmvc.test.autoconfigure.MockMvcWebClientAutoConfiguration, org.springframework.boot.webmvc.test.autoconfigure.MockMvcAutoConfiguration]], org.springframework.boot.test.context.PropertyMappingContextCustomizer@2d298995, org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@41fe9859, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@3e2822, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@1849db1a, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.webmvc.test.autoconfigure.WebDriverContextCustomizer@5f4d427e, org.springframework.boot.web.server.context.SpringBootTestRandomPortContextCustomizer@5d5d9e5, org.springframework.boot.test.context.SpringBootTestAnnotation@c80807d7], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+[INFO] 
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  24.302 s
+[INFO] Finished at: 2026-12-03T07:57:49+02:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.6.1:test (default-test) on project kcal-goal: 
+[ERROR] 
+[ERROR] See C:\Users\hp\Desktop\Kcal-goal\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
