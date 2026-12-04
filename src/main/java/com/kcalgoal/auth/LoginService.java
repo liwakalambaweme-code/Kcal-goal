@@ -1,5 +1,6 @@
 package com.kcalgoal.auth;
 
+import com.kcalgoal.account.AccountStatusRules;
 import com.kcalgoal.auth.LoginDtos.LoginRequest;
 import com.kcalgoal.auth.LoginDtos.LoginResponse;
 import com.kcalgoal.common.ApiException;
@@ -47,17 +48,19 @@ public class LoginService {
                 ? users.findByEmail(identifier.toLowerCase(Locale.ROOT))
                 : users.findByUsername(identifier);
 
+        Instant now = Instant.now();
         if (found.isEmpty()) {
             encoder.matches(req.password(), dummyHash);
             throw invalidCredentials();
         }
         User user = found.get();
-        if (user.getStatus() != UserStatus.ACTIVE) {
+        // A closed account can still log in during its 30-day waiting time (that brings it back).
+        // Anything else that is not active (for example an under-age account) is refused.
+        if (user.getStatus() != UserStatus.ACTIVE && !AccountStatusRules.canRestore(user, now)) {
             encoder.matches(req.password(), dummyHash);
             throw invalidCredentials();
         }
 
-        Instant now = Instant.now();
         if (user.isLocked(now)) {
             // The password is not even checked while locked.
             throw locked(now, user);
@@ -75,6 +78,9 @@ public class LoginService {
         }
 
         user.clearLoginFailures();
+        if (user.getStatus() != UserStatus.ACTIVE) {
+            AccountStatusRules.restore(user);
+        }
         String token = sessions.create(user);
         return new LoginResponse(token, user.getId(), user.getUsername(), user.getEmail(), user.isEmailVerified());
     }

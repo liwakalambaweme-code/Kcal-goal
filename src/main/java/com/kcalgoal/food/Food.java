@@ -50,6 +50,10 @@ public class Food {
 
     private UUID ownerUserId;
 
+    /** False for foods that should never be suggested as a meal (sugar, soft drink...). */
+    @Column(nullable = false)
+    private boolean recommendable = true;
+
     @Column(nullable = false, updatable = false)
     private Instant createdAt;
 
@@ -89,4 +93,5 @@ public class Food {
     public UUID getOwnerUserId() { return ownerUserId; }
     public Instant getCreatedAt() { return createdAt; }
     public boolean isCustom() { return ownerUserId != null; }
+    public boolean isRecommendable() { return recommendable; }
 }

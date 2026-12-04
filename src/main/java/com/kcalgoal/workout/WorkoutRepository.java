@@ -23,4 +23,8 @@ public interface WorkoutRepository extends JpaRepository<Workout, UUID> {
 
     @Query("select count(w) from Workout w where w.userId = :userId and w.status = :status and w.workoutDate >= :from")
     long countSince(@Param("userId") UUID userId, @Param("status") WorkoutStatus status, @Param("from") LocalDate from);
+
+    /** Workouts of one status on one day (used for the day's energy estimate). */
+    @Query("select w from Workout w where w.userId = :userId and w.status = :status and w.workoutDate = :date")
+    List<Workout> onDay(@Param("userId") UUID userId, @Param("status") WorkoutStatus status, @Param("date") LocalDate date);
 }
